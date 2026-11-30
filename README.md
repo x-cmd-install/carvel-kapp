@@ -14,11 +14,11 @@ x install carvel-kapp
 
 ## Code insight
 
-Total: **1,156,276** lines of code across **4210** files in the top 5 languages.
+Total: **1,156,339** lines of code across **4211** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,010,010 | 218,623 | 108,517 | 4049 |
+| Go | 1,010,073 | 218,625 | 108,529 | 4050 |
 | Yaml | 127,038 | 1,967 | 589 | 42 |
 | Protobuf | 8,706 | 23,803 | 4,921 | 68 |
 | AssemblyGAS | 6,767 | 370 | 1,779 | 49 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.66.2` (2026-11-12)
-- **Last commit**: 2026-11-15
+- **Last commit**: 2026-11-29
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,103 · **Forks**: 137 · **Open issues**: 380 · **Contributors**: 84
+- **Stars**: 1,103 · **Forks**: 137 · **Open issues**: 380 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 114 · **Merged PRs**: 459 · **Open PRs**: 24 · **Closed issues**: 273 · **Open issues**: 107 · **Commits**: 1081
+- **Releases**: 114 · **Merged PRs**: 460 · **Open PRs**: 23 · **Closed issues**: 274 · **Open issues**: 106 · **Commits**: 1083
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-05 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-10 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for carvel-kapp lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:47:07Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:05:01Z._
