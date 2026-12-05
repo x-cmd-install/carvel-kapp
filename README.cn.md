@@ -42,41 +42,41 @@ x install carvel-kapp
 
 ## 发布
 
-- **最新版本**: `v0.66.2` (2026-11-12)
+- **最新版本**: `v0.66.3` (2026-12-04)
 - **最近提交**: 2026-12-04
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 1,103 · **Fork**: 138 · **开放 issue**: 380 · **贡献者**: 88
+- **Star**: 1,102 · **Fork**: 138 · **开放 issue**: 380 · **贡献者**: 88
 
 ## 累计统计
 
-- **发布数**: 114 · **已合并 PR**: 463 · **开放 PR**: 21 · **已关闭 issue**: 275 · **开放 issue**: 105 · **提交数**: 1089
+- **发布数**: 115 · **已合并 PR**: 463 · **开放 PR**: 21 · **已关闭 issue**: 275 · **开放 issue**: 105 · **提交数**: 1089
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/checksums.txt) | 423 B | `other` |
-| [checksums.txt.pem](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/checksums.txt.pem) | 3.1 KiB | `other` |
-| [checksums.txt.sig](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/checksums.txt.sig) | 96 B | `other` |
-| [kapp-darwin-amd64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/kapp-darwin-amd64) | 74.9 MiB | `native/darwin/x64` |
-| [kapp-darwin-arm64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/kapp-darwin-arm64) | 70.8 MiB | `native/darwin/arm64` |
-| [kapp-linux-amd64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/kapp-linux-amd64) | 72.8 MiB | `native/linux/x64` |
-| [kapp-linux-arm64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/kapp-linux-arm64) | 68.1 MiB | `native/linux/arm64` |
-| [kapp-windows-amd64.exe](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.2/kapp-windows-amd64.exe) | 73.5 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/checksums.txt) | 423 B | `other` |
+| [checksums.txt.pem](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/checksums.txt.pem) | 3.1 KiB | `other` |
+| [checksums.txt.sig](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/checksums.txt.sig) | 96 B | `other` |
+| [kapp-darwin-amd64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/kapp-darwin-amd64) | 74.9 MiB | `native/darwin/x64` |
+| [kapp-darwin-arm64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/kapp-darwin-arm64) | 70.8 MiB | `native/darwin/arm64` |
+| [kapp-linux-amd64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/kapp-linux-amd64) | 72.8 MiB | `native/linux/x64` |
+| [kapp-linux-arm64](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/kapp-linux-arm64) | 68.1 MiB | `native/linux/arm64` |
+| [kapp-windows-amd64.exe](https://github.com/vmware-tanzu/carvel-kapp/releases/download/v0.66.3/kapp-windows-amd64.exe) | 73.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ carvel-kapp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:49:32Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:55:14Z._
