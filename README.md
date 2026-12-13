@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-13 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for carvel-kapp lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:53Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:44:03Z._
