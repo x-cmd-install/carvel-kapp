@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,102 · **Forks**: 140 · **Open issues**: 381 · **Contributors**: 88
+- **Stars**: 1,102 · **Forks**: 141 · **Open issues**: 381 · **Contributors**: 88
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 463 · **Open PRs**: 23 · **Closed issues**: 275 · **Open issues**: 106 · **Commits**: 1089
+- **Releases**: 115 · **Merged PRs**: 463 · **Open PRs**: 24 · **Closed issues**: 275 · **Open issues**: 106 · **Commits**: 1089
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for carvel-kapp lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:20:11Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:36:49Z._
