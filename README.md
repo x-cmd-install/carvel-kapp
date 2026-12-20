@@ -14,11 +14,11 @@ x install carvel-kapp
 
 ## Code insight
 
-Total: **1,156,454** lines of code across **4212** files in the top 5 languages.
+Total: **1,156,466** lines of code across **4212** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,010,188 | 218,645 | 108,541 | 4051 |
+| Go | 1,010,200 | 218,645 | 108,544 | 4051 |
 | Yaml | 127,038 | 1,967 | 589 | 42 |
 | Protobuf | 8,706 | 23,803 | 4,921 | 68 |
 | AssemblyGAS | 6,767 | 370 | 1,779 | 49 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.66.3` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-19
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 463 · **Open PRs**: 24 · **Closed issues**: 275 · **Open issues**: 106 · **Commits**: 1089
+- **Releases**: 115 · **Merged PRs**: 464 · **Open PRs**: 23 · **Closed issues**: 276 · **Open issues**: 105 · **Commits**: 1091
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 11 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for carvel-kapp lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:19:46Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:09:17Z._
